@@ -1,0 +1,41 @@
+# SMS Marketing Platform - Production Environment Configuration
+
+# Flask Configuration
+FLASK_ENV=production
+SECRET_KEY=sms-marketing-super-secret-key-2024-production
+DEBUG=False
+
+# Database Configuration
+DATABASE_URL=sqlite:///src/database/app.db
+SQLALCHEMY_TRACK_MODIFICATIONS=False
+
+# Security Configuration
+SESSION_COOKIE_SECURE=True
+SESSION_COOKIE_HTTPONLY=True
+SESSION_COOKIE_SAMESITE=Lax
+
+# Application Configuration
+APP_NAME=SMS Marketing Platform
+APP_VERSION=1.0.0
+
+# API Configuration
+API_RATE_LIMIT=1000
+API_TIMEOUT=30
+
+# Integration Configuration
+WEBHOOK_SECRET=sms-webhook-secret-2024
+API_KEY_PREFIX=sms_api_
+
+# Logging Configuration
+LOG_LEVEL=INFO
+LOG_FILE=logs/app.log
+
+# CORS Configuration
+CORS_ORIGINS=*
+CORS_METHODS=GET,POST,PUT,DELETE,OPTIONS
+CORS_HEADERS=Content-Type,Authorization
+
+# Production Optimizations
+SEND_FILE_MAX_AGE_DEFAULT=31536000
+PERMANENT_SESSION_LIFETIME=86400
+
